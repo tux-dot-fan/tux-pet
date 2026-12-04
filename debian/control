@@ -7,7 +7,7 @@ Standards-Version: 4.6.0
 
 Package: tux-pet
 Architecture: any
-Depends: ${shlibs:Depends}, ${misc:Depends}, libcairo2, libx11-6, libavcodec58 | libavcodec60, libavformat58 | libavformat60, libswscale5 | libswscale6
+Depends: ${shlibs:Depends}, ${misc:Depends}, libcairo2, libx11-6
 Description: A cute desktop pet for Linux
  Tux Pet is a virtual pet that lives on your desktop.
  It can walk, climb, jump, and interact with your windows.
